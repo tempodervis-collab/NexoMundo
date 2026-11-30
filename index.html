@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>NexoMundo | Conecta, Crea, Crece</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#101827;
+ color:white;
+}
+header{
+ padding:22px 18px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #29364b;
+}
+.logo{color:#f4c76a;font-size:23px;font-weight:bold}
+.login{
+ background:#f4c76a;color:#101827;
+ padding:10px 15px;border-radius:9px;
+ text-decoration:none;font-weight:bold;
+}
+main{padding:35px 20px;text-align:center}
+h1{font-size:36px;margin-bottom:12px}
+h1 span{color:#f4c76a}
+.intro{color:#c3ccda;line-height:1.6}
+.search{
+ width:100%;padding:15px;border-radius:10px;
+ border:0;margin:24px 0;font-size:15px;
+}
+.grid{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:13px;margin-top:25px;
+}
+.item{
+ background:#202e43;padding:23px 10px;
+ border-radius:14px;border:1px solid #34435a;
+}
+.item .emoji{font-size:30px}
+.item h3{font-size:15px}
+.item p{font-size:12px;color:#bdc8d8}
+footer{
+ text-align:center;padding:35px 15px;
+ color:#9ba9bc;font-size:12px;
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">NEXOMUNDO</div>
+ <a class="login" href="#acceso">Entrar</a>
+</header>
+<main>
+ <h1>Bienvenido a <span>NexoMundo</span></h1>
+ <p class="intro">
+ Conecta con oportunidades, descubre servicios,
+ compra, vende y crece con nosotros.
+ </p>
+ <input class="search" placeholder="¿Qué estás buscando?">
+ <h2>Explora NexoMundo</h2>
+ <div class="grid">
+  <div class="item">
+   <div class="emoji">🛍️</div>
+   <h3>Mercado</h3>
+   <p>Compra y vende productos.</p>
+  </div>
+  <div class="item">
+   <div class="emoji">💼</div>
+   <h3>Servicios</h3>
+   <p>Ofrece tus habilidades.</p>
+  </div>
+  <div class="item">
+   <div class="emoji">✨</div>
+   <h3>Inteligencia artificial</h3>
+   <p>Descubre nuevas herramientas.</p>
+  </div>
+  <div class="item">
+   <div class="emoji">🌎</div>
+   <h3>Comunidad</h3>
+   <p>Conecta con otras personas.</p>
+  </div>
+ </div>
+ <section id="acceso">
+  <h2>Tu próximo comienzo está aquí</h2>
+  <p class="intro">Únete gratuitamente a NexoMundo.</p>
+ </section>
+</main>
+<footer>
+ © 2026 NexoMundo. Todos los derechos reservados.
+</footer>
+</body>
+</html>
