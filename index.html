@@ -5,95 +5,261 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101827">
-<title>NexoMundo | Conecta, Crea, Crece</title>
+
+<title>NexoMundo | Conecta, Descubre y Crece</title>
+
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#101827;
- color:white;
+* {
+  box-sizing: border-box;
 }
-header{
- padding:22px 18px;
- display:flex;
- justify-content:space-between;
- align-items:center;
- border-bottom:1px solid #29364b;
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
 }
-.logo{color:#f4c76a;font-size:23px;font-weight:bold}
-.login{
- background:#f4c76a;color:#101827;
- padding:10px 15px;border-radius:9px;
- text-decoration:none;font-weight:bold;
+
+header {
+  padding: 22px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #29364b;
+  flex-wrap: wrap;
+  gap: 15px;
 }
-main{padding:35px 20px;text-align:center}
-h1{font-size:36px;margin-bottom:12px}
-h1 span{color:#f4c76a}
-.intro{color:#c3ccda;line-height:1.6}
-.search{
- width:100%;padding:15px;border-radius:10px;
- border:0;margin:24px 0;font-size:15px;
+
+.logotipo {
+  color: #f4c76a;
+  font-size: 23px;
+  font-weight: bold;
 }
-.grid{
- display:grid;grid-template-columns:1fr 1fr;
- gap:13px;margin-top:25px;
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 12px;
+  font-size: 14px;
 }
-.item{
- background:#202e43;padding:23px 10px;
- border-radius:14px;border:1px solid #34435a;
+
+nav a:hover {
+  color: #f4c76a;
 }
-.item .emoji{font-size:30px}
-.item h3{font-size:15px}
-.item p{font-size:12px;color:#bdc8d8}
-footer{
- text-align:center;padding:35px 15px;
- color:#9ba9bc;font-size:12px;
+
+.boton {
+  display: inline-block;
+  background: #f4c76a;
+  color: #101827;
+  padding: 11px 17px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 35px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+h1 span {
+  color: #f4c76a;
+}
+
+.introduccion {
+  color: #c3ccda;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto 25px;
+}
+
+.buscar {
+  width: 100%;
+  max-width: 500px;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #39465b;
+  margin: 20px auto;
+  font-size: 15px;
+}
+
+h2 {
+  color: #f4c76a;
+  margin-top: 35px;
+}
+
+.cuadricula {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.elemento {
+  background: #202e43;
+  padding: 24px 15px;
+  border-radius: 14px;
+  border: 1px solid #34435a;
+}
+
+.emoji {
+  font-size: 30px;
+}
+
+.elemento h3 {
+  color: #f4c76a;
+}
+
+.elemento p {
+  color: #bdc8d8;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.seccion {
+  margin-top: 45px;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  color: #9ba9bc;
+  font-size: 12px;
+  border-top: 1px solid #29364b;
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 29px;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  nav a {
+    margin-right: 8px;
+    margin-left: 0;
+  }
 }
 </style>
 </head>
+
 <body>
+
 <header>
- <div class="logo">NEXOMUNDO</div>
- <a class="login" href="#acceso">Entrar</a>
+  <div class="logotipo">NEXOMUNDO</div>
+
+  <nav>
+    <a href="#conecta">Conecta</a>
+    <a href="#descubre">Descubre</a>
+    <a href="#crece">Crece</a>
+    <a href="#acceso">Entrar</a>
+  </nav>
 </header>
+
 <main>
- <h1>Bienvenido a <span>NexoMundo</span></h1>
- <p class="intro">
- Conecta con oportunidades, descubre servicios,
- compra, vende y crece con nosotros.
- </p>
- <input class="search" placeholder="¿Qué estás buscando?">
- <h2>Explora NexoMundo</h2>
- <div class="grid">
-  <div class="item">
-   <div class="emoji">🛍️</div>
-   <h3>Mercado</h3>
-   <p>Compra y vende productos.</p>
+
+  <h1>Bienvenido a <span>NexoMundo</span></h1>
+
+  <p class="introduccion">
+    Conecta con personas, descubre servicios,
+    compra, vende y crece con nosotros.
+    Un mundo de oportunidades en un solo lugar.
+  </p>
+
+  <input
+    class="buscar"
+    type="search"
+    id="buscador"
+    placeholder="¿Qué estás buscando?"
+    oninput="buscarContenido()"
+  >
+
+  <h2 id="descubre">Explora NexoMundo</h2>
+
+  <div class="cuadricula" id="servicios">
+
+    <div class="elemento">
+      <div class="emoji">🤝</div>
+      <h3>Conecta</h3>
+      <p>Encuentra personas y nuevas oportunidades.</p>
+    </div>
+
+    <div class="elemento">
+      <div class="emoji">🌎</div>
+      <h3>Descubre</h3>
+      <p>Explora productos, servicios y novedades.</p>
+    </div>
+
+    <div class="elemento">
+      <div class="emoji">🚀</div>
+      <h3>Crece</h3>
+      <p>Impulsa tus ideas y desarrolla tu negocio.</p>
+    </div>
+
+    <div class="elemento">
+      <div class="emoji">🛍️</div>
+      <h3>Compra y vende</h3>
+      <p>Descubre oportunidades para compradores y vendedores.</p>
+    </div>
+
   </div>
-  <div class="item">
-   <div class="emoji">💼</div>
-   <h3>Servicios</h3>
-   <p>Ofrece tus habilidades.</p>
-  </div>
-  <div class="item">
-   <div class="emoji">✨</div>
-   <h3>Inteligencia artificial</h3>
-   <p>Descubre nuevas herramientas.</p>
-  </div>
-  <div class="item">
-   <div class="emoji">🌎</div>
-   <h3>Comunidad</h3>
-   <p>Conecta con otras personas.</p>
-  </div>
- </div>
- <section id="acceso">
-  <h2>Tu próximo comienzo está aquí</h2>
-  <p class="intro">Únete gratuitamente a NexoMundo.</p>
- </section>
+
+  <section class="seccion" id="conecta">
+    <h2>Un mundo de conexiones</h2>
+    <p class="introduccion">
+      NexoMundo busca reunir personas, negocios
+      y oportunidades de diferentes países.
+    </p>
+  </section>
+
+  <section class="seccion" id="crece">
+    <h2>Crece con NexoMundo</h2>
+    <p class="introduccion">
+      Tu espacio para descubrir oportunidades
+      y construir nuevas posibilidades.
+    </p>
+  </section>
+
+  <section class="seccion" id="acceso">
+    <h2>Únete a NexoMundo</h2>
+    <p class="introduccion">
+      El registro con Google, correo electrónico
+      y teléfono estará disponible al conectar
+      el sistema de autenticación.
+    </p>
+    <a class="boton" href="#acceso">Próximamente</a>
+  </section>
+
 </main>
+
 <footer>
-<p>© 2026 NexoMundo. Todos los derechos reservados.</p>
+  © 2026 NexoMundo. Todos los derechos reservados.
+  <p>Conecta · Descubre · Crece</p>
 </footer>
+
+<script>
+function buscarContenido() {
+  const texto = document
+    .getElementById("buscador")
+    .value.toLowerCase();
+
+  const elementos = document.querySelectorAll(".elemento");
+
+  elementos.forEach(function(elemento) {
+    elemento.style.display =
+      elemento.innerText.toLowerCase().includes(texto)
+      ? "block"
+      : "none";
+  });
+}
+</script>
+
 </body>
 </html>
