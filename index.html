@@ -227,15 +227,46 @@ footer {
     </p>
   </section>
 
-  <section class="seccion" id="acceso">
-    <h2>Únete a NexoMundo</h2>
-    <p class="introduccion">
-      El registro con Google, correo electrónico
-      y teléfono estará disponible al conectar
-      el sistema de autenticación.
-    </p>
-    <a class="boton" href="#acceso">Próximamente</a>
-  </section>
+  
+<section class="seccion" id="acceso">
+  <h2>Únete a NexoMundo</h2>
+  <p class="introduccion">
+    Crea tu cuenta y descubre oportunidades en todo el mundo.
+  </p>
+
+  <div class="elemento">
+    <h3>Crear cuenta o iniciar sesión</h3>
+
+    <input
+      type="email"
+      id="email"
+      placeholder="Tu correo electrónico"
+      required
+    >
+
+    <input
+      type="password"
+      id="password"
+      placeholder="Tu contraseña"
+      required
+    >
+
+    <button class="boton" onclick="registrarUsuario(event)">
+      Crear cuenta
+    </button>
+
+    <button class="boton" onclick="iniciarSesion(event)">
+      Iniciar sesión
+    </button>
+
+    <button class="boton" onclick="iniciarConGoogle()">
+      Continuar con Google
+    </button>
+
+    <p id="mensajeAcceso"></p>
+  </div>
+</section>
+
 
 </main>
 
