@@ -261,5 +261,20 @@ function buscarContenido() {
 }
 </script>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://vltkxkokdxjtrmtjphou.supabase.co";
+
+const SUPABASE_KEY = "sb_publishable_FT_Y-ZsUrU8wyujLgc55wA_K6F1LFjB";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+console.log("NexoMundo conectado con Supabase");
+</script>
+
 </body>
 </html>
