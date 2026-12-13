@@ -382,5 +382,27 @@ supabaseClient.auth.onAuthStateChange((event, session) => {
   }
 });
 </script>
+<section id="admin-panel" style="display:none; padding:25px; background:#111; color:white; margin:20px; border-radius:12px;">
+  <h2>Panel de administración NexoMundo</h2>
+  <p>Bienvenido, propietario.</p>
+  <p>Tu panel de control está preparado.</p>
+</section>
+
+<script>
+(async function () {
+  const { data: { session } } = await window.supabaseClient.auth.getSession();
+  if (!session) return;
+
+  const { data, error } = await window.supabaseClient
+    .from('user_roles')
+    .select('role')
+    .eq('user_id', session.user.id)
+    .maybeSingle();
+
+  if (!error && data && data.role === 'admin') {
+    document.getElementById('admin-panel').style.display = 'block';
+  }
+})();
+</script>
 </body>
 </html>
