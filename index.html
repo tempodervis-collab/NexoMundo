@@ -367,6 +367,20 @@ const supabaseClient = window.supabase.createClient(
 
 console.log("NexoMundo conectado con Supabase");
 </script>
+<script>
+supabaseClient.auth.getSession().then(({ data }) => {
+  if (data.session) {
+    document.getElementById("mensajeAcceso").textContent =
+      "¡Bienvenido a NexoMundo!";
+  }
+});
 
+supabaseClient.auth.onAuthStateChange((event, session) => {
+  if (session) {
+    document.getElementById("mensajeAcceso").textContent =
+      "¡Bienvenido a NexoMundo!";
+  }
+});
+</script>
 </body>
 </html>
