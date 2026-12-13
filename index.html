@@ -386,6 +386,10 @@ supabaseClient.auth.onAuthStateChange((event, session) => {
   <h2>Panel de administración NexoMundo</h2>
   <p>Bienvenido, propietario.</p>
   <p>Tu panel de control está preparado.</p>
+<hr>
+<h3>Administración de usuarios</h3>
+<button id="load-users">Ver usuarios registrados</button>
+<div id="users-list">Pulsa el botón para consultar usuarios.</div>
 </section>
 
 <script>
@@ -402,6 +406,26 @@ supabaseClient.auth.onAuthStateChange((event, session) => {
   if (!error && data && data.role === 'admin') {
     document.getElementById('admin-panel').style.display = 'block';
   }
+document.getElementById('load-users').addEventListener('click', async () => {
+  const list = document.getElementById('users-list');
+  list.textContent = 'Cargando usuarios...';
+
+  const { data, error } = await supabaseClient.rpc('admin_list_users');
+
+  if (error) {
+    list.textContent = 'Error: ' + error.message;
+    return;
+  }
+
+  if (!data || data.length === 0) {
+    list.textContent = 'No hay usuarios registrados.';
+    return;
+  }
+
+  list.innerHTML = '<ul>' + data.map(user =>
+    '<li>' + user.email + ' — ' + user.role + '</li>'
+  ).join('') + '</ul>';
+});
 })();
 </script>
 </body>
