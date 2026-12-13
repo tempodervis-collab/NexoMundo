@@ -420,7 +420,7 @@ supabaseClient.auth.onAuthStateChange((event, session) => {
     .maybeSingle();
 
   if (!error && data && data.role === 'admin') {
-    document.getElementById('admin-panel').style.display = 'block';
+    document.getElementById('adminpanel').style.display = 'block';
   }
 document.getElementById('load-users').addEventListener('click', async () => {
   const list = document.getElementById('users-list');
