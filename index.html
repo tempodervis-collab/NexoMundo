@@ -390,10 +390,10 @@ supabaseClient.auth.onAuthStateChange((event, session) => {
 
 <script>
 (async function () {
-  const { data: { session } } = await window.supabaseClient.auth.getSession();
+  const { data: { session } } = await supabaseClient.auth.getSession();
   if (!session) return;
 
-  const { data, error } = await window.supabaseClient
+  const { data, error } = await supabaseClient
     .from('user_roles')
     .select('role')
     .eq('user_id', session.user.id)
