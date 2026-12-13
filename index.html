@@ -382,14 +382,30 @@ supabaseClient.auth.onAuthStateChange((event, session) => {
   }
 });
 </script>
-<section id="admin-panel" style="display:none; padding:25px; background:#111; color:white; margin:20px; border-radius:12px;">
-  <h2>Panel de administración NexoMundo</h2>
+<section id="adminPanel">
+  <h2>Panel de control NexoMundo</h2>
+
   <p>Bienvenido, propietario.</p>
-  <p>Tu panel de control está preparado.</p>
-<hr>
-<h3>Administración de usuarios</h3>
-<button id="load-users">Ver usuarios registrados</button>
-<div id="users-list">Pulsa el botón para consultar usuarios.</div>
+
+  <div class="admin-menu">
+    <h3>Administración</h3>
+
+    <button onclick="alert('Gestión de usuarios próximamente')">
+      Gestión de usuarios
+    </button>
+
+    <button onclick="alert('Configuración de NexoMundo')">
+      Configuración
+    </button>
+
+    <button onclick="alert('Estadísticas próximamente')">
+      Estadísticas
+    </button>
+
+    <button onclick="supabase.auth.signOut().then(() => location.reload())">
+      Cerrar sesión
+    </button>
+  </div>
 </section>
 
 <script>
